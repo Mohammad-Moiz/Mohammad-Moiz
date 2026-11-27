@@ -1,48 +1,113 @@
-- 👋 Hi, I’m **@Muhammad Moiz Khan**,  a Passionate and Dedicated Software Engineer from Pakistan proﬁcient in leveraging powerful Backedend frameworks such as Fast, Flask, Django and NodeJS and Front-End Technologies like html5, css3 and ReactJS to build robust APIs and web applications, alongside proﬁciency in data analysis, EDA, ETL pipelines and modern Generative AI tools and frameworks including LangChain, Llama Index, Transformers, RAG and LLMs. 
-- 🎓 I'm a Graduate of NED University of Engineering and Technology,Karachi,Pakistan in Biomedical Engineering'2022.
-- 👀 I’m interested in leveraging Python Frameworks to build robust web apps, alongside in designing ETL (Extract, Transfrom, Load) Pieplines, Data Analytics, Machine Learning , Generative AI to build AI Chatbots that will make tasks more easier.
-- 🌱 I’m currently working on Python, Javascript, Generative Al and Software Engineering Projects.
-- 🌱 I’m currently learning TypeScript and ReactJS to enhanced my skills to next level and create effective and robust Frontends of Web Applications. Alongside I am exploring Data Cloud Services of Azure, AWS, Google Cloud, etc..
-- 🗣️ I’m looking to collaborate with Open-Source Projects and hackathons for Software Development.
-- 📫 Reach out to me @kmohammadmoiz01@gmail.com
-- 📫 Reach out to me on Linkedin www.linkedin.com/in/muhammad-moiz-khan-bb7213216
-- ⚡ Goal for 2024 ->> to become a skilled software developer expert in diversed skills like frontend technologies: html, css, ReactJS, Streamlit, etc and Backend Frameworks like Django, Flask, Fast, NodeJS, TypeScrpit alongside usie latest trends in market like Generative AI framworks and LLMsand Cloud Services to be excelled as a Fullstack Generative AI CLoud Software Development Engineer.
-- 😎 Fun fact: I love to read books, articles and like to play Cricket.
+<div align="center">
 
-![Azure](https://img.shields.io/badge/Azure-0078D7?logo=microsoft-azure&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
-![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?logo=google-cloud&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?logo=apache-kafka&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?logo=mariadb&logoColor=white)
-![MSSQL](https://img.shields.io/badge/MSSQL-CC2927?logo=microsoft-sql-server&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikit-learn&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?logo=python&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-007ACC?logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=power-bi&logoColor=black)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-2C4F7C?logo=python&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?logo=apache-spark&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?logo=apache-airflow&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-000000?logo=python&logoColor=white)
-<!---
-Mohammad-Moiz/Mohammad-Moiz is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+# Hi, I'm Muhammad Moiz Khan 👋
+
+### AI/ML Engineer · Agentic AI & LLM Systems · Backend & AI Systems Architecture
+
+**Building production-ready AI systems — from intelligent agents and retrieval pipelines to scalable APIs and real-world products.**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-moiz-khan-bb7213216/)
+[![Email](https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kmohammadmoiz01@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Mohammad--Moiz-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mohammad-Moiz)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a **Pakistan-based AI and software engineer** with **4 years of industry experience** spanning generative AI, NLP, machine learning, backend engineering, and data-intensive applications. I enjoy turning ambitious AI ideas into reliable systems with thoughtful architecture, strong APIs, retrieval quality, observability, and testing.
+
+My work includes **LLM-powered agents, multi-agent workflows, retrieval-augmented generation (RAG), semantic search, voice AI, recommendation systems, and production API services**. I work across Python backends and modern frontend technologies, collaborating on the full journey from proof of concept to deployment.
+
+- 🔭 **Currently focused on:** Agentic AI, source-grounded assistants, scalable backend architecture, AI product engineering, and evaluation of real-world LLM systems.
+- 🧠 **Especially interested in:** LangGraph orchestration, tool calling, long-term memory, hybrid retrieval, vector search, and LLM reliability.
+- 🤝 **Open to:** AI engineering collaborations, meaningful open-source projects, developer communities, and technical partnerships.
+- 🎓 **Education:** B.E. in Biomedical Engineering, **NED University of Engineering & Technology**, Karachi — **2022**.
+- 🏏 **Outside tech:** Reading books and articles, and playing cricket.
+
+## 🚀 What I'm Building & Have Worked On
+
+### Ilmverse — AI-Powered Islamic Knowledge Platform
+
+Working on the architecture and engineering of an AI-powered knowledge and research experience focused on **source-grounded answers** and access to Islamic scholarship.
+
+- Agentic chat workflows with **LangGraph**, tool calling, and context-aware conversations.
+- **Hybrid RAG** and domain-specific retrieval across Islamic literature, using vector search and structured source references.
+- Scalable **FastAPI** services, **PostgreSQL**, **Redis**, **Qdrant**, and **Neo4j** for application workflows, retrieval, and memory-related systems.
+- Conversation lifecycle, streaming responses, multilingual UX, evaluation harnesses, privacy controls, and automated regression testing.
+
+### Selected AI & Software Projects
+
+| Project / Area | What I Worked On |
+| --- | --- |
+| **OVAL Voice Control / AI Assistant** | Voice-driven assistance, multi-agent orchestration, context-aware interactions, and connected-device workflows. |
+| **TalentOS Course Recommendation Engine** | Personalized learning and career recommendations using embeddings, semantic similarity, skill-gap analysis, and FastAPI. |
+| **Nerdy Buddy** | AI-driven educational and learning experiences. |
+| **Brand Guard** | AI-powered brand and content analysis workflows. |
+| **RAG & Document Intelligence** | Retrieval pipelines, secure document search, vector databases, and source-grounded responses. |
+| **Text-to-SQL & Data Engineering** | Natural-language-to-database workflows, ETL pipelines, analytics, and Python data processing. |
+
+> Some professional projects are proprietary; public repositories may not be available for every item.
+
+## 🛠️ Technical Toolkit
+
+**AI, LLMs & Agentic Systems**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-24292F?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG_%26_Agents-3949AB?style=flat-square)
+![LoRA / QLoRA](https://img.shields.io/badge/LoRA_%2F_QLoRA-6A1B9A?style=flat-square)
+
+**Backend, Frontend & APIs**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square)
+
+**Databases, Search & Data Engineering**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
+![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+
+**Cloud, DevOps & Engineering Tools**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+## 🎯 What Matters to Me
+
+I believe effective AI products need more than a good model. They need **trustworthy data, clear evaluation, reliable infrastructure, thoughtful user experiences, and responsible deployment**. I'm particularly excited by systems that combine research, engineering, and real-world usefulness.
+
+## 📫 Let's Connect
+
+I'm happy to connect with engineers, researchers, builders, and teams working on impactful AI and software products.
+
+- **LinkedIn:** [Muhammad Moiz Khan](https://www.linkedin.com/in/muhammad-moiz-khan-bb7213216/)
+- **Email:** [kmohammadmoiz01@gmail.com](mailto:kmohammadmoiz01@gmail.com)
+- **GitHub:** [@Mohammad-Moiz](https://github.com/Mohammad-Moiz)
+  <sub>Build thoughtfully. Test rigorously. Keep learning.</sub>
+</div>
